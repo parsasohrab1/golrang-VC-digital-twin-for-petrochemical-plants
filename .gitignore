@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+backend/data/
+backend/tests/_workdir/
+*.db
+*.joblib
+node_modules/
+frontend/dist/
+.DS_Store
+.env
+*.log

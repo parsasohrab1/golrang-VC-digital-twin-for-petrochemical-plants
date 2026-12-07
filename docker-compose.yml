@@ -1,0 +1,13 @@
+services:
+  reason:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      REASON_STATIC: /app/static
+      REASON_DATA: /data
+    volumes:
+      - reason-data:/data
+
+volumes:
+  reason-data:
